@@ -48,22 +48,6 @@
     "maxTokens": 131072
   },
   {
-    "id": "deepseek/deepseek-v4.1-flash",
-    "name": "Deepseek V4.1 Flash",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 131072,
-    "maxTokens": 131072
-  },
-  {
     "id": "deepseek/deepseek-v4.1-flash-1017",
     "name": "Deepseek V4.1 Flash 1017",
     "reasoning": false,
@@ -82,22 +66,6 @@
   {
     "id": "minimax/minimax-m3.1-flash",
     "name": "Minimax M3.1 Flash",
-    "reasoning": false,
-    "input": [
-      "text"
-    ],
-    "cost": {
-      "input": 0,
-      "output": 0,
-      "cacheRead": 0,
-      "cacheWrite": 0
-    },
-    "contextWindow": 131072,
-    "maxTokens": 131072
-  },
-  {
-    "id": "moonshotai/kimi-k3",
-    "name": "Kimi K3",
     "reasoning": false,
     "input": [
       "text"
