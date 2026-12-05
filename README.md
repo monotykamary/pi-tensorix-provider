@@ -40,6 +40,7 @@ _32 models — DeepSeek, Kimi, GLM, Qwen, MiniMax, Llama — all **free** for [p
 | Minimax M3.1 Flash | 131K | ❌ | ❌ | **Free** | **Free** |
 | Qwen3.8 2.4t A95b | 131K | ❌ | ❌ | **Free** | **Free** |
 | Qwen3.8 27b | 131K | ❌ | ❌ | **Free** | **Free** |
+| Qwen4 35b A3b | 131K | ❌ | ❌ | **Free** | **Free** |
 
 ## Installation
 

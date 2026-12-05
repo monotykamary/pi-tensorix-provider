@@ -128,6 +128,22 @@
     "maxTokens": 131072
   },
   {
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen4 35b A3b",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072
+  },
+  {
     "id": "z-ai/glm-5.2",
     "name": "Glm 5.2",
     "reasoning": false,
