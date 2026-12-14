@@ -30,12 +30,10 @@ _32 models — DeepSeek, Kimi, GLM, Qwen, MiniMax, Llama — all **free** for [p
 | Chatterbox Turbo | 131K | ❌ | ❌ | **Free** | **Free** |
 | Deepseek V4 Flash 0731 | 131K | ❌ | ✅ | **Free** | **Free** |
 | Deepseek V4 Pro 0813 | 131K | ❌ | ❌ | **Free** | **Free** |
-| Deepseek V4.1 Flash | 131K | ❌ | ❌ | **Free** | **Free** |
 | Deepseek V4.1 Flash 1017 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Glm 5.2 | 131K | ❌ | ✅ | **Free** | **Free** |
 | Glm 5.3 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Glm 5.3 Flash | 131K | ❌ | ❌ | **Free** | **Free** |
-| Kimi K3 | 131K | ✅ | ✅ | **Free** | **Free** |
 | Kimi K3.1 Pro | 131K | ❌ | ❌ | **Free** | **Free** |
 | Minimax M3.1 Flash | 131K | ❌ | ❌ | **Free** | **Free** |
 | Qwen3.8 2.4t A95b | 131K | ❌ | ❌ | **Free** | **Free** |
