@@ -31,6 +31,7 @@ _32 models — DeepSeek, Kimi, GLM, Qwen, MiniMax, Llama — all **free** for [p
 | Deepseek V4 Flash 0731 | 131K | ❌ | ✅ | **Free** | **Free** |
 | Deepseek V4 Pro 0813 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Deepseek V4.1 Flash 1017 | 131K | ❌ | ❌ | **Free** | **Free** |
+| Deepseek V4.1 Flash 1214 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Glm 5.2 | 131K | ❌ | ✅ | **Free** | **Free** |
 | Glm 5.3 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Glm 5.3 Flash | 131K | ❌ | ❌ | **Free** | **Free** |
