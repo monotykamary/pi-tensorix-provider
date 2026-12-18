@@ -16,6 +16,38 @@
     "maxTokens": 131072
   },
   {
+    "id": "cloudflare/clef",
+    "name": "Clef",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072
+  },
+  {
+    "id": "cloudflare/clef-flash",
+    "name": "Clef Flash",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072
+  },
+  {
     "id": "deepseek/deepseek-v4-flash-0731",
     "name": "Deepseek V4 Flash 0731",
     "reasoning": false,

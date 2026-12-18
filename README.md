@@ -28,6 +28,8 @@ _32 models — DeepSeek, Kimi, GLM, Qwen, MiniMax, Llama — all **free** for [p
 | Model | Context | Vision | Reasoning | Input $/M | Output $/M |
 |-------|---------|--------|-----------|-----------|------------|
 | Chatterbox Turbo | 131K | ❌ | ❌ | **Free** | **Free** |
+| Clef | 131K | ❌ | ❌ | **Free** | **Free** |
+| Clef Flash | 131K | ❌ | ❌ | **Free** | **Free** |
 | Deepseek V4 Flash 0731 | 131K | ❌ | ✅ | **Free** | **Free** |
 | Deepseek V4 Pro 0813 | 131K | ❌ | ❌ | **Free** | **Free** |
 | Deepseek V4.1 Flash 1017 | 131K | ❌ | ❌ | **Free** | **Free** |
