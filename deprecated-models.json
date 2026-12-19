@@ -1,1 +1,70 @@
-{}
+{
+  "deepseek/deepseek-v4-pro-0813": {
+    "id": "deepseek/deepseek-v4-pro-0813",
+    "name": "Deepseek V4 Pro 0813",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-19T04:55:19.814Z"
+  },
+  "minimax/minimax-m3.1-flash": {
+    "id": "minimax/minimax-m3.1-flash",
+    "name": "Minimax M3.1 Flash",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-19T04:55:19.814Z"
+  },
+  "qwen/qwen3.8-2.4t-a95b": {
+    "id": "qwen/qwen3.8-2.4t-a95b",
+    "name": "Qwen3.8 2.4t A95b",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-19T04:55:19.814Z"
+  },
+  "qwen/qwen3.8-27b": {
+    "id": "qwen/qwen3.8-27b",
+    "name": "Qwen3.8 27b",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072,
+    "deprecatedAt": "2026-12-19T04:55:19.814Z"
+  }
+}
