@@ -32,6 +32,22 @@
     "maxTokens": 131072
   },
   {
+    "id": "cloudflare/clef-2",
+    "name": "Clef 2",
+    "reasoning": false,
+    "input": [
+      "text"
+    ],
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "cacheRead": 0,
+      "cacheWrite": 0
+    },
+    "contextWindow": 131072,
+    "maxTokens": 131072
+  },
+  {
     "id": "cloudflare/clef-flash",
     "name": "Clef Flash",
     "reasoning": false,
@@ -112,8 +128,8 @@
     "maxTokens": 131072
   },
   {
-    "id": "qwen/qwen4-35b-a3b",
-    "name": "Qwen4 35b A3b",
+    "id": "nvidia/nemotron-3.5-decision-8b",
+    "name": "Nemotron 3.5 Decision 8b",
     "reasoning": false,
     "input": [
       "text"
@@ -128,8 +144,8 @@
     "maxTokens": 131072
   },
   {
-    "id": "z-ai/glm-5.2",
-    "name": "Glm 5.2",
+    "id": "qwen/qwen4-35b-a3b",
+    "name": "Qwen4 35b A3b",
     "reasoning": false,
     "input": [
       "text"
